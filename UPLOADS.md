@@ -111,3 +111,6 @@ Updated automatically by the upload workflow.
 | 2026-11-28T03:00:00+00:00 | jataka-who-is-eldest | Jataka | https://youtube.com/shorts/9d-iDv70kEI | तीनों में सबसे बड़ा कौन निकला? / Who Is the Eldest? / Jataka Tale |
 | 2026-11-28T07:30:00+00:00 | mulla-falcon-pigeon | Mulla Nasruddin | https://youtube.com/shorts/M9GQ2KdVyKQ | मुल्ला ने बाज़ को कबूतर क्यों बना दिया? / The Falcon and the Scissors / Mulla Nasruddin Story |
 | 2026-11-28T14:00:00+00:00 | birbal-best-weapon | Akbar-Birbal | https://youtube.com/shorts/BmCBUKpGbiE | बीरबल ने पागल हाथी को कैसे भगाया? / The Best Weapon / Akbar Birbal Story |
+| 2026-11-29T03:00:00+00:00 | jataka-otters-jackal | Jataka | https://youtube.com/shorts/crqICJ0acvw | दो ऊदबिलाव, एक मछली, और चालाक सियार / The Otters and the Jackal / Jataka Tale |
+| 2026-11-29T07:30:00+00:00 | birbal-four-fools | Akbar-Birbal | https://youtube.com/shorts/1Rqt5OSJAaY | बीरबल ने चार मूर्ख कैसे ढूँढे? / The Four Fools / Akbar Birbal Story |
+| 2026-11-29T14:00:00+00:00 | mulla-soup-of-soup | Mulla Nasruddin | https://youtube.com/shorts/ErNDNU-XEFM | मुल्ला ने मेहमानों को गरम पानी क्यों परोसा? / Soup of the Soup / Mulla Nasruddin Story |
