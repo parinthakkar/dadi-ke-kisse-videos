@@ -114,3 +114,6 @@ Updated automatically by the upload workflow.
 | 2026-11-29T03:00:00+00:00 | jataka-otters-jackal | Jataka | https://youtube.com/shorts/crqICJ0acvw | दो ऊदबिलाव, एक मछली, और चालाक सियार / The Otters and the Jackal / Jataka Tale |
 | 2026-11-29T07:30:00+00:00 | birbal-four-fools | Akbar-Birbal | https://youtube.com/shorts/1Rqt5OSJAaY | बीरबल ने चार मूर्ख कैसे ढूँढे? / The Four Fools / Akbar Birbal Story |
 | 2026-11-29T14:00:00+00:00 | mulla-soup-of-soup | Mulla Nasruddin | https://youtube.com/shorts/ErNDNU-XEFM | मुल्ला ने मेहमानों को गरम पानी क्यों परोसा? / Soup of the Soup / Mulla Nasruddin Story |
+| 2026-11-30T03:00:00+00:00 | birbal-tree-witness | Akbar-Birbal | https://youtube.com/shorts/_PgNnRTWDPg | बीरबल ने पेड़ को गवाह कैसे बनाया? / The Tree That Caught a Liar / Akbar Birbal Story |
+| 2026-11-30T07:30:00+00:00 | mulla-sun-moon | Mulla Nasruddin | https://youtube.com/shorts/LB_CRGhac84 | मुल्ला ने चांद को सूरज से बेहतर क्यों बताया? / Sun or Moon? / Mulla Nasruddin Story |
+| 2026-11-30T14:00:00+00:00 | panchatantra-donkey-no-heart | Panchatantra | https://youtube.com/shorts/gvWgZqBujAI | गधे का दिल कहां गया? / The Donkey With No Heart / Panchatantra Story |
