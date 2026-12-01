@@ -117,3 +117,6 @@ Updated automatically by the upload workflow.
 | 2026-11-30T03:00:00+00:00 | birbal-tree-witness | Akbar-Birbal | https://youtube.com/shorts/_PgNnRTWDPg | बीरबल ने पेड़ को गवाह कैसे बनाया? / The Tree That Caught a Liar / Akbar Birbal Story |
 | 2026-11-30T07:30:00+00:00 | mulla-sun-moon | Mulla Nasruddin | https://youtube.com/shorts/LB_CRGhac84 | मुल्ला ने चांद को सूरज से बेहतर क्यों बताया? / Sun or Moon? / Mulla Nasruddin Story |
 | 2026-11-30T14:00:00+00:00 | panchatantra-donkey-no-heart | Panchatantra | https://youtube.com/shorts/gvWgZqBujAI | गधे का दिल कहां गया? / The Donkey With No Heart / Panchatantra Story |
+| 2026-12-01T03:00:00+00:00 | panchatantra-golden-droppings | Panchatantra | https://youtube.com/shorts/jvnQqRNBrRk | सोने की बीट वाला पक्षी कैसे उड़ गया? / The Bird with Golden Droppings / Panchatantra Story |
+| 2026-12-01T07:30:00+00:00 | jataka-deer-woodpecker-tortoise | Jataka | https://youtube.com/shorts/vqZKpzHnzjU | दो छोटे दोस्तों ने हिरण को कैसे बचाया? / The Deer, the Tortoise and the Woodpecker / Jataka Tale |
+| 2026-12-01T14:00:00+00:00 | birbal-tobacco-donkey | Akbar-Birbal | https://youtube.com/shorts/I-rl327wmRs | बीरबल ने अकबर के ताने का जवाब कैसे दिया? / Birbal and the Tobacco Donkey / Akbar Birbal Story |
