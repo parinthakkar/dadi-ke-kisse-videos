@@ -120,3 +120,6 @@ Updated automatically by the upload workflow.
 | 2026-12-01T03:00:00+00:00 | panchatantra-golden-droppings | Panchatantra | https://youtube.com/shorts/jvnQqRNBrRk | सोने की बीट वाला पक्षी कैसे उड़ गया? / The Bird with Golden Droppings / Panchatantra Story |
 | 2026-12-01T07:30:00+00:00 | jataka-deer-woodpecker-tortoise | Jataka | https://youtube.com/shorts/vqZKpzHnzjU | दो छोटे दोस्तों ने हिरण को कैसे बचाया? / The Deer, the Tortoise and the Woodpecker / Jataka Tale |
 | 2026-12-01T14:00:00+00:00 | birbal-tobacco-donkey | Akbar-Birbal | https://youtube.com/shorts/I-rl327wmRs | बीरबल ने अकबर के ताने का जवाब कैसे दिया? / Birbal and the Tobacco Donkey / Akbar Birbal Story |
+| 2026-12-02T03:08:24+00:00 | panchatantra-camel-sacrifice | Panchatantra | https://youtube.com/shorts/xzREteOjCzc | शेर ने ऊँट से किया वादा कैसे तोड़ा? / The Camel Who Trusted Too Much / Panchatantra Story |
+| 2026-12-02T07:30:00+00:00 | tenali-broken-vases | Tenali Rama | https://youtube.com/shorts/_2VRH92trpg | नौकर ने राजा के फूलदान क्यों तोड़े? / The Broken Vases / Tenali Rama Story |
+| 2026-12-02T14:00:00+00:00 | mulla-quilt-fight | Mulla Nasruddin | https://youtube.com/shorts/MNN1y8aWuOQ | मुल्ला की रजाई कहाँ गई? / Mulla's Missing Quilt / Mulla Nasruddin Story |
