@@ -123,3 +123,6 @@ Updated automatically by the upload workflow.
 | 2026-12-02T03:08:24+00:00 | panchatantra-camel-sacrifice | Panchatantra | https://youtube.com/shorts/xzREteOjCzc | शेर ने ऊँट से किया वादा कैसे तोड़ा? / The Camel Who Trusted Too Much / Panchatantra Story |
 | 2026-12-02T07:30:00+00:00 | tenali-broken-vases | Tenali Rama | https://youtube.com/shorts/_2VRH92trpg | नौकर ने राजा के फूलदान क्यों तोड़े? / The Broken Vases / Tenali Rama Story |
 | 2026-12-02T14:00:00+00:00 | mulla-quilt-fight | Mulla Nasruddin | https://youtube.com/shorts/MNN1y8aWuOQ | मुल्ला की रजाई कहाँ गई? / Mulla's Missing Quilt / Mulla Nasruddin Story |
+| 2026-12-03T07:56:28+00:00 | panchatantra-talking-cave | Panchatantra | https://youtube.com/shorts/wgcSSGsc3nU | सियार ने छिपे शेर को कैसे पहचाना? / The Talking Cave / Panchatantra Story |
+| 2026-12-03T08:16:28+00:00 | jataka-greedy-crow | Jataka | https://youtube.com/shorts/m43bxzTGurg | लालची कौए के साथ रसोई में क्या हुआ? / The Greedy Crow / Jataka Tale |
+| 2026-12-03T14:00:00+00:00 | birbal-camel-neck | Akbar-Birbal | https://youtube.com/shorts/_AWi63KcrOc | बीरबल ने बादशाह को वादा कैसे याद दिलाया? / The Camel's Crooked Neck / Akbar Birbal Story |
