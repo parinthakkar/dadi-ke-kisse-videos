@@ -126,3 +126,6 @@ Updated automatically by the upload workflow.
 | 2026-12-03T07:56:28+00:00 | panchatantra-talking-cave | Panchatantra | https://youtube.com/shorts/wgcSSGsc3nU | सियार ने छिपे शेर को कैसे पहचाना? / The Talking Cave / Panchatantra Story |
 | 2026-12-03T08:16:28+00:00 | jataka-greedy-crow | Jataka | https://youtube.com/shorts/m43bxzTGurg | लालची कौए के साथ रसोई में क्या हुआ? / The Greedy Crow / Jataka Tale |
 | 2026-12-03T14:00:00+00:00 | birbal-camel-neck | Akbar-Birbal | https://youtube.com/shorts/_AWi63KcrOc | बीरबल ने बादशाह को वादा कैसे याद दिलाया? / The Camel's Crooked Neck / Akbar Birbal Story |
+| 2026-12-04T08:15:09+00:00 | tenali-kali-boon | Tenali Rama | https://youtube.com/shorts/eE9pKEkgr1I | तेनाली ने दोनों कटोरे क्यों पी लिए? / Tenali and the Goddess's Two Bowls / Tenali Rama Story |
+| 2026-12-04T08:35:09+00:00 | mulla-donkey-no-food | Mulla Nasruddin | https://youtube.com/shorts/eQdfUTwq3R0 | मुल्ला का गधा भूखा रहना सीख पाया? / The Donkey Taught Not to Eat / Mulla Nasruddin Story |
+| 2026-12-04T14:00:00+00:00 | panchatantra-jackal-bowstring | Panchatantra | https://youtube.com/shorts/0To2QaEV_bU | लालची सियार को धनुष ने कैसे सबक सिखाया? / The Greedy Jackal and the Bow / Panchatantra Story |
