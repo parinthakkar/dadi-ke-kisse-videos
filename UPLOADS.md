@@ -129,3 +129,6 @@ Updated automatically by the upload workflow.
 | 2026-12-04T08:15:09+00:00 | tenali-kali-boon | Tenali Rama | https://youtube.com/shorts/eE9pKEkgr1I | तेनाली ने दोनों कटोरे क्यों पी लिए? / Tenali and the Goddess's Two Bowls / Tenali Rama Story |
 | 2026-12-04T08:35:09+00:00 | mulla-donkey-no-food | Mulla Nasruddin | https://youtube.com/shorts/eQdfUTwq3R0 | मुल्ला का गधा भूखा रहना सीख पाया? / The Donkey Taught Not to Eat / Mulla Nasruddin Story |
 | 2026-12-04T14:00:00+00:00 | panchatantra-jackal-bowstring | Panchatantra | https://youtube.com/shorts/0To2QaEV_bU | लालची सियार को धनुष ने कैसे सबक सिखाया? / The Greedy Jackal and the Bow / Panchatantra Story |
+| 2026-12-05T03:00:00+00:00 | birbal-magic-donkey | Akbar-Birbal | https://youtube.com/shorts/aDSHd7nHYdk | बीरबल के जादुई गधे ने चोर कैसे पकड़ा? / The Magic Donkey / Akbar Birbal Story |
+| 2026-12-05T07:30:00+00:00 | jataka-mosquito-axe | Jataka | https://youtube.com/shorts/4GRA0fhdANc | बेटे ने मच्छर पर कुल्हाड़ी क्यों चलाई? / The Mosquito and the Axe / Jataka Tale |
+| 2026-12-05T14:00:00+00:00 | mulla-doomsday-lamb | Mulla Nasruddin | https://youtube.com/shorts/j9zicGopu9s | मुल्ला ने दोस्तों के कपड़े क्यों जला दिए? / The End-of-the-World Feast / Mulla Nasruddin Story |
