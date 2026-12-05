@@ -132,3 +132,6 @@ Updated automatically by the upload workflow.
 | 2026-12-05T03:00:00+00:00 | birbal-magic-donkey | Akbar-Birbal | https://youtube.com/shorts/aDSHd7nHYdk | बीरबल के जादुई गधे ने चोर कैसे पकड़ा? / The Magic Donkey / Akbar Birbal Story |
 | 2026-12-05T07:30:00+00:00 | jataka-mosquito-axe | Jataka | https://youtube.com/shorts/4GRA0fhdANc | बेटे ने मच्छर पर कुल्हाड़ी क्यों चलाई? / The Mosquito and the Axe / Jataka Tale |
 | 2026-12-05T14:00:00+00:00 | mulla-doomsday-lamb | Mulla Nasruddin | https://youtube.com/shorts/j9zicGopu9s | मुल्ला ने दोस्तों के कपड़े क्यों जला दिए? / The End-of-the-World Feast / Mulla Nasruddin Story |
+| 2026-12-06T03:00:00+00:00 | panchatantra-tiger-bracelet | Panchatantra | https://youtube.com/shorts/OrRp2zoRa_s | बूढ़ा बाघ सोने का कंगन क्यों बाँट रहा था? / The Tiger's Golden Bait / Panchatantra Story |
+| 2026-12-06T07:30:00+00:00 | birbal-son-in-law-gallows | Akbar-Birbal | https://youtube.com/shorts/xCNe23-EYO8 | बीरबल ने सोने की फाँसी किसके लिए बनवाई? / The Golden Gallows / Akbar Birbal Story |
+| 2026-12-06T14:00:00+00:00 | jataka-sandy-road | Jataka | https://youtube.com/shorts/h1G3m4hM9sE | रेगिस्तान के पत्थर के नीचे क्या छुपा था? / Water Under the Rock / Jataka Tale |
