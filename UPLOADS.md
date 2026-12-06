@@ -135,3 +135,6 @@ Updated automatically by the upload workflow.
 | 2026-12-06T03:00:00+00:00 | panchatantra-tiger-bracelet | Panchatantra | https://youtube.com/shorts/OrRp2zoRa_s | बूढ़ा बाघ सोने का कंगन क्यों बाँट रहा था? / The Tiger's Golden Bait / Panchatantra Story |
 | 2026-12-06T07:30:00+00:00 | birbal-son-in-law-gallows | Akbar-Birbal | https://youtube.com/shorts/xCNe23-EYO8 | बीरबल ने सोने की फाँसी किसके लिए बनवाई? / The Golden Gallows / Akbar Birbal Story |
 | 2026-12-06T14:00:00+00:00 | jataka-sandy-road | Jataka | https://youtube.com/shorts/h1G3m4hM9sE | रेगिस्तान के पत्थर के नीचे क्या छुपा था? / Water Under the Rock / Jataka Tale |
+| 2026-12-07T03:00:00+00:00 | birbal-cotton-flower | Akbar-Birbal | https://youtube.com/shorts/Re55IDSCVWc | बीरबल ने कपास के फूल को सबसे अच्छा क्यों कहा? / The Best Flower / Akbar Birbal Story |
+| 2026-12-07T07:30:00+00:00 | panchatantra-snake-gold-coins | Panchatantra | https://youtube.com/shorts/vdCgSyUu2_8 | सोने के सिक्के देने वाला साँप क्यों गायब हुआ? / The Gold-Giving Snake / Panchatantra Story |
+| 2026-12-07T14:00:00+00:00 | mulla-hot-cold-breath | Mulla Nasruddin | https://youtube.com/shorts/vlXTGjHyyIE | मुल्ला की एक फूँक, गर्म भी, ठंडी भी? / Hot and Cold Breath / Mulla Nasruddin Story |
