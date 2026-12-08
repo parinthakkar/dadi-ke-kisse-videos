@@ -141,3 +141,6 @@ Updated automatically by the upload workflow.
 | 2026-12-08T03:00:00+00:00 | tenali-red-peacock | Tenali Rama | https://youtube.com/shorts/XJPWSja9jYU | तेनालीराम ने लाल मोर का राज़ कैसे खोला? / The Red Peacock / Tenali Rama Story |
 | 2026-12-08T07:30:00+00:00 | jataka-golden-bowl | Jataka | https://youtube.com/shorts/QoaTPYEdKoc | लालची फेरीवाले ने सोने का कटोरा कैसे खोया? / The Golden Bowl / Jataka Tale |
 | 2026-12-08T14:00:00+00:00 | mulla-candle-cold-night | Mulla Nasruddin | https://youtube.com/shorts/cpCh8SzpGi0 | मुल्ला नसरुद्दीन ने मोमबत्ती पर खाना क्यों रखा? / The Candle and the Pot / Mulla Nasruddin Story |
+| 2026-12-09T03:00:00+00:00 | birbal-ox-milk | Akbar-Birbal | https://youtube.com/shorts/fD2BP9AXF7w | अकबर ने माँगा बैल का दूध, बीरबल की बेटी ने कैसे दिया जवाब? / Akbar Birbal Story |
+| 2026-12-09T07:30:00+00:00 | panchatantra-thief-demon | Panchatantra | https://youtube.com/shorts/6YNbc-9Repk | चोर और राक्षस एक ही रात, एक ही घर में! फिर क्या हुआ? / The Thief and the Demon / Panchatantra Story |
+| 2026-12-09T14:00:00+00:00 | jataka-dancing-peacock | Jataka | https://youtube.com/shorts/FJhQOLdU8IY | मोर के एक नाच ने, सब कुछ कैसे छीन लिया? / The Dancing Peacock / Jataka Tale |
