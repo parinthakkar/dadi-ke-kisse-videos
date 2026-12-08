@@ -138,3 +138,6 @@ Updated automatically by the upload workflow.
 | 2026-12-07T03:00:00+00:00 | birbal-cotton-flower | Akbar-Birbal | https://youtube.com/shorts/Re55IDSCVWc | बीरबल ने कपास के फूल को सबसे अच्छा क्यों कहा? / The Best Flower / Akbar Birbal Story |
 | 2026-12-07T07:30:00+00:00 | panchatantra-snake-gold-coins | Panchatantra | https://youtube.com/shorts/vdCgSyUu2_8 | सोने के सिक्के देने वाला साँप क्यों गायब हुआ? / The Gold-Giving Snake / Panchatantra Story |
 | 2026-12-07T14:00:00+00:00 | mulla-hot-cold-breath | Mulla Nasruddin | https://youtube.com/shorts/vlXTGjHyyIE | मुल्ला की एक फूँक, गर्म भी, ठंडी भी? / Hot and Cold Breath / Mulla Nasruddin Story |
+| 2026-12-08T03:00:00+00:00 | tenali-red-peacock | Tenali Rama | https://youtube.com/shorts/XJPWSja9jYU | तेनालीराम ने लाल मोर का राज़ कैसे खोला? / The Red Peacock / Tenali Rama Story |
+| 2026-12-08T07:30:00+00:00 | jataka-golden-bowl | Jataka | https://youtube.com/shorts/QoaTPYEdKoc | लालची फेरीवाले ने सोने का कटोरा कैसे खोया? / The Golden Bowl / Jataka Tale |
+| 2026-12-08T14:00:00+00:00 | mulla-candle-cold-night | Mulla Nasruddin | https://youtube.com/shorts/cpCh8SzpGi0 | मुल्ला नसरुद्दीन ने मोमबत्ती पर खाना क्यों रखा? / The Candle and the Pot / Mulla Nasruddin Story |
