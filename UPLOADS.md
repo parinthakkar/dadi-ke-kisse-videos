@@ -144,3 +144,6 @@ Updated automatically by the upload workflow.
 | 2026-12-09T03:00:00+00:00 | birbal-ox-milk | Akbar-Birbal | https://youtube.com/shorts/fD2BP9AXF7w | अकबर ने माँगा बैल का दूध, बीरबल की बेटी ने कैसे दिया जवाब? / Akbar Birbal Story |
 | 2026-12-09T07:30:00+00:00 | panchatantra-thief-demon | Panchatantra | https://youtube.com/shorts/6YNbc-9Repk | चोर और राक्षस एक ही रात, एक ही घर में! फिर क्या हुआ? / The Thief and the Demon / Panchatantra Story |
 | 2026-12-09T14:00:00+00:00 | jataka-dancing-peacock | Jataka | https://youtube.com/shorts/FJhQOLdU8IY | मोर के एक नाच ने, सब कुछ कैसे छीन लिया? / The Dancing Peacock / Jataka Tale |
+| 2026-12-10T03:31:21+00:00 | birbal-what-god-does | Akbar-Birbal | https://youtube.com/shorts/J0kJA4471BE | भगवान क्या करते हैं? बीरबल का अनोखा जवाब / What Does God Do? / Akbar Birbal Story |
+| 2026-12-10T07:30:00+00:00 | mulla-big-fish | Mulla Nasruddin | https://youtube.com/shorts/FNDt_33_srU | मुल्ला ने बड़ी मछली क्यों उठाई? / The Bigger Fish / Mulla Nasruddin Story |
+| 2026-12-10T14:00:00+00:00 | panchatantra-two-fish-frog | Panchatantra | https://youtube.com/shorts/jSNAVNngJys | दो चालाक मछलियाँ, एक सीधा मेंढक / The Two Fish and the Frog / Panchatantra Story |
