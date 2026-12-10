@@ -147,3 +147,6 @@ Updated automatically by the upload workflow.
 | 2026-12-10T03:31:21+00:00 | birbal-what-god-does | Akbar-Birbal | https://youtube.com/shorts/J0kJA4471BE | भगवान क्या करते हैं? बीरबल का अनोखा जवाब / What Does God Do? / Akbar Birbal Story |
 | 2026-12-10T07:30:00+00:00 | mulla-big-fish | Mulla Nasruddin | https://youtube.com/shorts/FNDt_33_srU | मुल्ला ने बड़ी मछली क्यों उठाई? / The Bigger Fish / Mulla Nasruddin Story |
 | 2026-12-10T14:00:00+00:00 | panchatantra-two-fish-frog | Panchatantra | https://youtube.com/shorts/jSNAVNngJys | दो चालाक मछलियाँ, एक सीधा मेंढक / The Two Fish and the Frog / Panchatantra Story |
+| 2026-12-11T03:00:00+00:00 | mulla-eat-the-accounts | Mulla Nasruddin | https://youtube.com/shorts/nAYSgMa4mIY | मुल्ला नसरुद्दीन रोटी पर हिसाब क्यों लाए? / Accounts Written on Bread / Mulla Nasruddin Story |
+| 2026-12-11T07:30:00+00:00 | panchatantra-brahmin-crab | Panchatantra | https://youtube.com/shorts/rdIfbKZYz_0 | नन्हे केकड़े ने ब्राह्मण की जान कैसे बचाई? / The Brahmin and the Crab / Panchatantra Story |
+| 2026-12-11T14:00:00+00:00 | vikram-betaal-three-suitors | Vikram-Betaal | https://youtube.com/shorts/xI1SvAa5tA8 | एक लड़की, तीन दूल्हे: असली पति कौन? / Three Suitors, One Bride / Vikram Betaal Story |
