@@ -150,3 +150,6 @@ Updated automatically by the upload workflow.
 | 2026-12-11T03:00:00+00:00 | mulla-eat-the-accounts | Mulla Nasruddin | https://youtube.com/shorts/nAYSgMa4mIY | मुल्ला नसरुद्दीन रोटी पर हिसाब क्यों लाए? / Accounts Written on Bread / Mulla Nasruddin Story |
 | 2026-12-11T07:30:00+00:00 | panchatantra-brahmin-crab | Panchatantra | https://youtube.com/shorts/rdIfbKZYz_0 | नन्हे केकड़े ने ब्राह्मण की जान कैसे बचाई? / The Brahmin and the Crab / Panchatantra Story |
 | 2026-12-11T14:00:00+00:00 | vikram-betaal-three-suitors | Vikram-Betaal | https://youtube.com/shorts/xI1SvAa5tA8 | एक लड़की, तीन दूल्हे: असली पति कौन? / Three Suitors, One Bride / Vikram Betaal Story |
+| 2026-12-12T03:00:00+00:00 | jataka-rice-measure | Jataka | https://youtube.com/shorts/q74nSSNm_tU | जातक कथा: पूरा बनारस, मुट्ठी भर चावल का? / The Price of a Handful of Rice / Jataka Tales |
+| 2026-12-12T07:30:00+00:00 | mulla-archery | Mulla Nasruddin | https://youtube.com/shorts/Gs_dJ3JtfQ4 | मुल्ला नसरुद्दीन का तीर कहाँ लगा? / Mulla's Three Arrows / Mulla Nasruddin Story |
+| 2026-12-12T14:00:00+00:00 | panchatantra-wise-swan | Panchatantra | https://youtube.com/shorts/ateEdpeDkwk | बूढ़े हंस ने सबको जाल से कैसे बचाया? / The Wise Old Swan / Panchatantra Story |
