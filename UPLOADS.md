@@ -153,3 +153,6 @@ Updated automatically by the upload workflow.
 | 2026-12-12T03:00:00+00:00 | jataka-rice-measure | Jataka | https://youtube.com/shorts/q74nSSNm_tU | जातक कथा: पूरा बनारस, मुट्ठी भर चावल का? / The Price of a Handful of Rice / Jataka Tales |
 | 2026-12-12T07:30:00+00:00 | mulla-archery | Mulla Nasruddin | https://youtube.com/shorts/Gs_dJ3JtfQ4 | मुल्ला नसरुद्दीन का तीर कहाँ लगा? / Mulla's Three Arrows / Mulla Nasruddin Story |
 | 2026-12-12T14:00:00+00:00 | panchatantra-wise-swan | Panchatantra | https://youtube.com/shorts/ateEdpeDkwk | बूढ़े हंस ने सबको जाल से कैसे बचाया? / The Wise Old Swan / Panchatantra Story |
+| 2026-12-13T04:51:54+00:00 | jataka-elephant-dog | Jataka | https://youtube.com/shorts/ZkuqhPO7yGk | राजा का हाथी खाना क्यों छोड़ बैठा? / The Elephant Who Missed His Friend / Jataka Tale |
+| 2026-12-13T07:30:00+00:00 | birbal-sun-shade | Akbar-Birbal | https://youtube.com/shorts/uYucnUTIfXs | बीरबल को अकबर ने धूप-छाँव से कैसे ढूंढा? / Half Sun, Half Shade / Akbar Birbal Story |
+| 2026-12-13T14:00:00+00:00 | tenali-carry-hill | Tenali Rama | https://youtube.com/shorts/1S6HNg06ya0 | तेनाली ने पहाड़ी कंधे पर कैसे उठाई? / Tenali Lifts a Hill / Tenali Rama Story |
