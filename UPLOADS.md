@@ -156,3 +156,6 @@ Updated automatically by the upload workflow.
 | 2026-12-13T04:51:54+00:00 | jataka-elephant-dog | Jataka | https://youtube.com/shorts/ZkuqhPO7yGk | राजा का हाथी खाना क्यों छोड़ बैठा? / The Elephant Who Missed His Friend / Jataka Tale |
 | 2026-12-13T07:30:00+00:00 | birbal-sun-shade | Akbar-Birbal | https://youtube.com/shorts/uYucnUTIfXs | बीरबल को अकबर ने धूप-छाँव से कैसे ढूंढा? / Half Sun, Half Shade / Akbar Birbal Story |
 | 2026-12-13T14:00:00+00:00 | tenali-carry-hill | Tenali Rama | https://youtube.com/shorts/1S6HNg06ya0 | तेनाली ने पहाड़ी कंधे पर कैसे उठाई? / Tenali Lifts a Hill / Tenali Rama Story |
+| 2026-12-14T03:00:00+00:00 | mulla-slap-fine | Mulla Nasruddin | https://youtube.com/shorts/g6M6aTfpWjM | मुल्ला ने काजी को थप्पड़ क्यों मारा? / The Slap and the Copper Coin / Mulla Nasruddin Story |
+| 2026-12-14T07:30:00+00:00 | panchatantra-brahmin-dream | Panchatantra | https://youtube.com/shorts/rqKpKV76RHo | सत्तू के घड़े ने ब्राह्मण का महल कैसे गिराया? / The Brahmin's Dream / Panchatantra Story |
+| 2026-12-14T14:00:00+00:00 | birbal-truth-lie-fingers | Akbar-Birbal | https://youtube.com/shorts/BUUDzGcWW9w | बीरबल ने सच और झूठ का फर्क कैसे नापा? / Four Fingers Apart / Akbar Birbal Story |
