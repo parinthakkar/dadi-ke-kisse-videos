@@ -159,3 +159,6 @@ Updated automatically by the upload workflow.
 | 2026-12-14T03:00:00+00:00 | mulla-slap-fine | Mulla Nasruddin | https://youtube.com/shorts/g6M6aTfpWjM | मुल्ला ने काजी को थप्पड़ क्यों मारा? / The Slap and the Copper Coin / Mulla Nasruddin Story |
 | 2026-12-14T07:30:00+00:00 | panchatantra-brahmin-dream | Panchatantra | https://youtube.com/shorts/rqKpKV76RHo | सत्तू के घड़े ने ब्राह्मण का महल कैसे गिराया? / The Brahmin's Dream / Panchatantra Story |
 | 2026-12-14T14:00:00+00:00 | birbal-truth-lie-fingers | Akbar-Birbal | https://youtube.com/shorts/BUUDzGcWW9w | बीरबल ने सच और झूठ का फर्क कैसे नापा? / Four Fingers Apart / Akbar Birbal Story |
+| 2026-12-15T03:00:00+00:00 | tenali-firewood-seller | Tenali Rama | https://youtube.com/shorts/Fz7FiQcXj6M | तेनालीराम ने घमंडी विद्वान को कैसे हराया? / A Handful of Grain / Tenali Rama Story |
+| 2026-12-15T07:30:00+00:00 | panchatantra-crows-owls | Panchatantra | https://youtube.com/shorts/Zos1ZHzocF4 | बूढ़े कौवे ने उल्लुओं को कैसे हराया? / The Crows and the Owls / Panchatantra Story |
+| 2026-12-15T14:00:00+00:00 | mulla-tiger-powder | Mulla Nasruddin | https://youtube.com/shorts/KpGrB34t-zA | मुल्ला नसरुद्दीन शेरों को कैसे भगाते थे? / Keeping the Tigers Away / Mulla Nasruddin Story |
