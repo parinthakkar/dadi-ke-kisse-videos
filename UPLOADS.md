@@ -162,3 +162,6 @@ Updated automatically by the upload workflow.
 | 2026-12-15T03:00:00+00:00 | tenali-firewood-seller | Tenali Rama | https://youtube.com/shorts/Fz7FiQcXj6M | तेनालीराम ने घमंडी विद्वान को कैसे हराया? / A Handful of Grain / Tenali Rama Story |
 | 2026-12-15T07:30:00+00:00 | panchatantra-crows-owls | Panchatantra | https://youtube.com/shorts/Zos1ZHzocF4 | बूढ़े कौवे ने उल्लुओं को कैसे हराया? / The Crows and the Owls / Panchatantra Story |
 | 2026-12-15T14:00:00+00:00 | mulla-tiger-powder | Mulla Nasruddin | https://youtube.com/shorts/KpGrB34t-zA | मुल्ला नसरुद्दीन शेरों को कैसे भगाते थे? / Keeping the Tigers Away / Mulla Nasruddin Story |
+| 2026-12-16T03:00:00+00:00 | birbal-persia-moon | Akbar-Birbal | https://youtube.com/shorts/1_aKOwBCEU0 | बीरबल ने अकबर को दूज का चाँद क्यों कहा? / Full Moon or New Moon? / Akbar Birbal Story |
+| 2026-12-16T07:30:00+00:00 | tenali-choose-death | Tenali Rama | https://youtube.com/shorts/2Eln_Vfgxv8 | तेनालीराम ने मौत को कैसे हराया? / Choose Your Own Death / Tenali Rama Story |
+| 2026-12-16T14:00:00+00:00 | mulla-fell-roof | Mulla Nasruddin | https://youtube.com/shorts/UctgQ3A4f2U | मुल्ला नसरुद्दीन ने हकीम को क्यों मना किया? / The Man Who Fell Off the Roof / Mulla Nasruddin Story |
