@@ -165,3 +165,6 @@ Updated automatically by the upload workflow.
 | 2026-12-16T03:00:00+00:00 | birbal-persia-moon | Akbar-Birbal | https://youtube.com/shorts/1_aKOwBCEU0 | बीरबल ने अकबर को दूज का चाँद क्यों कहा? / Full Moon or New Moon? / Akbar Birbal Story |
 | 2026-12-16T07:30:00+00:00 | tenali-choose-death | Tenali Rama | https://youtube.com/shorts/2Eln_Vfgxv8 | तेनालीराम ने मौत को कैसे हराया? / Choose Your Own Death / Tenali Rama Story |
 | 2026-12-16T14:00:00+00:00 | mulla-fell-roof | Mulla Nasruddin | https://youtube.com/shorts/UctgQ3A4f2U | मुल्ला नसरुद्दीन ने हकीम को क्यों मना किया? / The Man Who Fell Off the Roof / Mulla Nasruddin Story |
+| 2026-12-17T03:00:00+00:00 | birbal-why-god-runs | Akbar-Birbal | https://youtube.com/shorts/CscEgxk6sYQ | भगवान खुद क्यों दौड़े? बीरबल का जवाब / Why God Comes Himself / Akbar Birbal Story |
+| 2026-12-17T07:30:00+00:00 | mulla-scholar-questions | Mulla Nasruddin | https://youtube.com/shorts/9hv9Fm4ARRw | मुल्ला नसरुद्दीन ने विद्वान को कैसे चुप कराया? / Three Impossible Questions / Mulla Nasruddin Story |
+| 2026-12-17T14:00:00+00:00 | panchatantra-snake-ants | Panchatantra | https://youtube.com/shorts/_B7OYZGBJ20 | घमंडी नाग चींटियों से कैसे हारा? / The Proud Snake and the Ants / Panchatantra Story |
