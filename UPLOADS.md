@@ -168,3 +168,6 @@ Updated automatically by the upload workflow.
 | 2026-12-17T03:00:00+00:00 | birbal-why-god-runs | Akbar-Birbal | https://youtube.com/shorts/CscEgxk6sYQ | भगवान खुद क्यों दौड़े? बीरबल का जवाब / Why God Comes Himself / Akbar Birbal Story |
 | 2026-12-17T07:30:00+00:00 | mulla-scholar-questions | Mulla Nasruddin | https://youtube.com/shorts/9hv9Fm4ARRw | मुल्ला नसरुद्दीन ने विद्वान को कैसे चुप कराया? / Three Impossible Questions / Mulla Nasruddin Story |
 | 2026-12-17T14:00:00+00:00 | panchatantra-snake-ants | Panchatantra | https://youtube.com/shorts/_B7OYZGBJ20 | घमंडी नाग चींटियों से कैसे हारा? / The Proud Snake and the Ants / Panchatantra Story |
+| 2026-12-18T03:00:00+00:00 | panchatantra-tittibha-sea | Panchatantra | https://youtube.com/shorts/bMhgrB2y-vM | नन्ही टिटहरी ने समुद्र को कैसे झुकाया? / The Tiny Bird vs the Sea / Panchatantra Story |
+| 2026-12-18T07:30:00+00:00 | jataka-feeding-dead-ox | Jataka | https://youtube.com/shorts/T20zkmxo7KA | सुजात मरे हुए बैल को घास क्यों खिला रहा था? / Feeding the Dead Ox / Jataka Tale |
+| 2026-12-18T14:00:00+00:00 | vikram-betaal-three-queens | Vikram-Betaal | https://youtube.com/shorts/MmNHdsNCECY | बेताल की पहेली: सबसे नाज़ुक रानी कौन? / The Three Delicate Queens / Vikram Betaal Story |
