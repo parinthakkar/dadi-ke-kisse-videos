@@ -174,3 +174,6 @@ Updated automatically by the upload workflow.
 | 2026-12-19T03:00:00+00:00 | birbal-one-question | Akbar-Birbal | https://youtube.com/shorts/V2PihOuV53k | बीरबल ने सबसे कठिन सवाल का जवाब कैसे दिया? / Just One Question / Akbar Birbal Story |
 | 2026-12-19T07:30:00+00:00 | jataka-makhadeva-grey-hair | Jataka | https://youtube.com/shorts/HFx-HPBLBPc | एक सफेद बाल ने राजा का राज कैसे छुड़वाया? / The King's First Grey Hair / Jataka Tale |
 | 2026-12-19T14:00:00+00:00 | gopal-hilsa-fish | Gopal Bhar | https://youtube.com/shorts/XRBKkt3RJ5w | गोपाल की मछली किसी को क्यों नहीं दिखी? / The Fish Nobody Noticed / Gopal Bhar Story |
+| 2026-12-20T03:00:00+00:00 | jataka-grateful-animals | Jataka | https://youtube.com/shorts/zvT0h09epeA | चार जान बचाईं, धोखा किसने दिया? / The Ungrateful Prince / Jataka Tale |
+| 2026-12-20T07:30:00+00:00 | panchatantra-jackal-elephant-carcass | Panchatantra | https://youtube.com/shorts/F9yakTu7BpY | सियार ने शेर, बाघ और तेंदुए को कैसे चकमा दिया? / The Clever Jackal / Panchatantra Story |
+| 2026-12-20T14:00:00+00:00 | vikram-betaal-swapped-heads | Vikram-Betaal | https://youtube.com/shorts/X2cpAivNq5k | पति और भाई के सिर बदल गए! अब पति कौन? / The Swapped Heads / Vikram Betaal Story |
