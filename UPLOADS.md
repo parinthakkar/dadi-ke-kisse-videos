@@ -180,3 +180,6 @@ Updated automatically by the upload workflow.
 | 2026-12-21T03:00:00+00:00 | panchatantra-mouse-treasure | Panchatantra | https://youtube.com/shorts/ph-HUS2rZYI | नन्हा चूहा छत तक कैसे उछलता था? / The Mouse Who Slept on Gold / Panchatantra Story |
 | 2026-12-21T07:30:00+00:00 | mulla-boiled-seeds | Mulla Nasruddin | https://youtube.com/shorts/ByVd9tCbgFI | मुल्ला नसरुद्दीन ने उबले दाने क्यों बोए? / Five Eggs, 10,000 Coins / Mulla Nasruddin Story |
 | 2026-12-21T14:00:00+00:00 | jataka-dead-mouse-merchant | Jataka | https://youtube.com/shorts/Af9DpyCet6s | मरे हुए चूहे से लड़का अमीर कैसे बना? / The Mouse Merchant / Jataka Tale |
+| 2026-12-22T03:00:00+00:00 | birbal-wax-lion | Akbar-Birbal | https://youtube.com/shorts/WJyU73aZvw4 | बीरबल ने बंद पिंजरे से शेर कैसे निकाला? / The Wax Lion in the Cage / Akbar Birbal Story |
+| 2026-12-22T07:30:00+00:00 | tenali-wells-wedding | Tenali Rama | https://youtube.com/shorts/uLwx9wccPQ8 | तेनालीराम ने कुओं की शादी का जवाब कैसे दिया? / The Wells' Wedding Invitation / Tenali Rama Story |
+| 2026-12-22T14:00:00+00:00 | mulla-shot-cloak | Mulla Nasruddin | https://youtube.com/shorts/7-IQGgdZiio | मुल्ला नसरुद्दीन ने आधी रात किस पर तीर चलाया? / The Thief in the Yard / Mulla Nasruddin Story |
