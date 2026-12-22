@@ -183,3 +183,6 @@ Updated automatically by the upload workflow.
 | 2026-12-22T03:00:00+00:00 | birbal-wax-lion | Akbar-Birbal | https://youtube.com/shorts/WJyU73aZvw4 | बीरबल ने बंद पिंजरे से शेर कैसे निकाला? / The Wax Lion in the Cage / Akbar Birbal Story |
 | 2026-12-22T07:30:00+00:00 | tenali-wells-wedding | Tenali Rama | https://youtube.com/shorts/uLwx9wccPQ8 | तेनालीराम ने कुओं की शादी का जवाब कैसे दिया? / The Wells' Wedding Invitation / Tenali Rama Story |
 | 2026-12-22T14:00:00+00:00 | mulla-shot-cloak | Mulla Nasruddin | https://youtube.com/shorts/7-IQGgdZiio | मुल्ला नसरुद्दीन ने आधी रात किस पर तीर चलाया? / The Thief in the Yard / Mulla Nasruddin Story |
+| 2026-12-23T03:00:00+00:00 | birbal-attar-drop | Akbar-Birbal | https://youtube.com/shorts/NmoJVjsbKcQ | अकबर ने इत्र का पूरा हौज क्यों भरवाया? / The Drop of Perfume / Akbar Birbal Story |
+| 2026-12-23T07:30:00+00:00 | panchatantra-louse-bug | Panchatantra | https://youtube.com/shorts/WuYr5wSf5rc | राजा के बिस्तर में छुपी जूँ कैसे पकड़ी गई? / The Louse and the Bedbug / Panchatantra Story |
+| 2026-12-23T14:00:00+00:00 | vikram-betaal-poisoned-food | Vikram-Betaal | https://youtube.com/shorts/bjH3OSXGMSE | बेताल का सवाल: ज़हर वाली खीर का दोषी कौन? / The Poisoned Kheer / Vikram Betaal Story |
