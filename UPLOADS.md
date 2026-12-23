@@ -186,3 +186,6 @@ Updated automatically by the upload workflow.
 | 2026-12-23T03:00:00+00:00 | birbal-attar-drop | Akbar-Birbal | https://youtube.com/shorts/NmoJVjsbKcQ | अकबर ने इत्र का पूरा हौज क्यों भरवाया? / The Drop of Perfume / Akbar Birbal Story |
 | 2026-12-23T07:30:00+00:00 | panchatantra-louse-bug | Panchatantra | https://youtube.com/shorts/WuYr5wSf5rc | राजा के बिस्तर में छुपी जूँ कैसे पकड़ी गई? / The Louse and the Bedbug / Panchatantra Story |
 | 2026-12-23T14:00:00+00:00 | vikram-betaal-poisoned-food | Vikram-Betaal | https://youtube.com/shorts/bjH3OSXGMSE | बेताल का सवाल: ज़हर वाली खीर का दोषी कौन? / The Poisoned Kheer / Vikram Betaal Story |
+| 2026-12-24T03:00:00+00:00 | jataka-vedabbha-treasure | Jataka | https://youtube.com/shorts/PKTDrjOgdC8 | आसमान से खजाना बरसा, पर कोई बचा क्यों नहीं? / The Treasure That Rained / Jataka Tale |
+| 2026-12-24T07:30:00+00:00 | panchatantra-jackal-lion-cubs | Panchatantra | https://youtube.com/shorts/7T8GZvz38E0 | शेरनी का तीसरा बेटा, शेर नहीं था! / The Jackal Raised by Lions / Panchatantra Story |
+| 2026-12-24T14:00:00+00:00 | birbal-sky-palace | Akbar-Birbal | https://youtube.com/shorts/RJka0SILP0I | बीरबल ने हवा में महल कैसे बनाया? / The Palace in the Sky / Akbar Birbal Story |
