@@ -189,3 +189,6 @@ Updated automatically by the upload workflow.
 | 2026-12-24T03:00:00+00:00 | jataka-vedabbha-treasure | Jataka | https://youtube.com/shorts/PKTDrjOgdC8 | आसमान से खजाना बरसा, पर कोई बचा क्यों नहीं? / The Treasure That Rained / Jataka Tale |
 | 2026-12-24T07:30:00+00:00 | panchatantra-jackal-lion-cubs | Panchatantra | https://youtube.com/shorts/7T8GZvz38E0 | शेरनी का तीसरा बेटा, शेर नहीं था! / The Jackal Raised by Lions / Panchatantra Story |
 | 2026-12-24T14:00:00+00:00 | birbal-sky-palace | Akbar-Birbal | https://youtube.com/shorts/RJka0SILP0I | बीरबल ने हवा में महल कैसे बनाया? / The Palace in the Sky / Akbar Birbal Story |
+| 2026-12-25T03:00:00+00:00 | jataka-sakka-nests | Jataka | https://youtube.com/shorts/rTWDRTqW-o8 | इंद्र ने हारी हुई जंग कैसे जीती? / The King Who Turned Back / Jataka Story |
+| 2026-12-25T07:30:00+00:00 | panchatantra-two-headed-weaver | Panchatantra | https://youtube.com/shorts/NLskFmyxm8g | जुलाहे का वरदान बना मुसीबत! / The Weaver's Foolish Wish / Panchatantra Story |
+| 2026-12-25T14:00:00+00:00 | mulla-house-nail | Mulla Nasruddin | https://youtube.com/shorts/iCneWk2Puac | मुल्ला की एक कील ने घर कैसे वापस दिलाया? / Nasruddin's Nail / Mulla Nasruddin Story |
